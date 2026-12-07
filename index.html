@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#263f32">
+<meta name="description" content="Guía botánica del tomillo (Thymus vulgaris): características, cultivo, usos culinarios y precauciones.">
+<title>Tomillo | Herbarium</title>
+<style>
+:root{--forest:#263f32;--forest2:#3d5b48;--sage:#87977d;--sage-light:#e3e9df;--cream:#f5f2e9;--paper:#fffdf8;--earth:#a87855;--text:#29372e;--muted:#68736a;--line:#e4e5d9;--shadow:0 12px 35px #263f3212}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Georgia,"Times New Roman",serif;background:var(--paper);color:var(--text);line-height:1.7}
+h1,h2,h3,h4,nav,button,.sans{font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.container{width:min(1140px,90%);margin:auto}
+.section{padding:82px 0}
+.eyebrow{display:block;color:var(--earth);font:700 11px Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:12px}
+.heading{max-width:720px;margin-bottom:38px}
+.heading h2{font-size:clamp(29px,4vw,43px);line-height:1.2;color:var(--forest);margin-bottom:13px}
+.heading p{color:var(--muted)}
+header{position:sticky;top:0;z-index:20;background:#fffdf8f2;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navbar{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font:700 20px Arial,sans-serif;color:var(--forest);letter-spacing:-.5px}
+.logo small{display:block;color:var(--earth);font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.nav-links{display:flex;gap:21px;list-style:none}
+.nav-links a{font:600 12px Arial,sans-serif;color:var(--text)}
+.nav-links a:hover{color:var(--earth)}
+.menu-toggle{display:none;border:0;background:none;color:var(--forest);font-size:27px}
+.hero{min-height:570px;display:flex;align-items:center;color:white;background-color:var(--forest);background-image:linear-gradient(90deg,rgba(25,48,36,.94),rgba(25,48,36,.72) 52%,rgba(25,48,36,.18)),url("https://commons.wikimedia.org/wiki/Special:FilePath/THYMUS%20VULGARIS.jpg");background-position:center;background-size:cover;background-repeat:no-repeat}
+.hero-inner{padding:95px 0}
+.hero-tag{font:700 11px Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#e5c6a6}
+.hero h1{font-size:clamp(44px,7vw,76px);line-height:1.05;max-width:700px;margin:20px 0}
+.hero h1 em{display:block;font-size:.45em;font-weight:400;color:#dce4d7;margin-top:12px}
+.hero p{max-width:570px;color:#e5ebe3;font-size:17px;margin-bottom:27px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 20px;border-radius:4px;font:600 13px Arial,sans-serif;border:1px solid #ffffff90}
+.btn.primary{background:var(--forest2);border-color:var(--forest2);color:white}
+.btn.secondary{color:white}
+.btn:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.intro,.identification,.uses,.faq{background:var(--cream)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.two-col h2{color:var(--forest);font-size:34px;line-height:1.2;margin-bottom:17px}
+.two-col p{color:var(--muted);margin-bottom:13px}
+.quote{background:var(--forest);color:white;padding:32px;border-radius:5px}
+.quote strong{font:700 22px Arial,sans-serif;display:block;margin-bottom:12px}
+.quote p{color:#dce4d7}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{padding:23px;background:white;border:1px solid var(--line);border-radius:5px;box-shadow:0 3px 12px #263f3205}
+.card .ico{font-size:25px;margin-bottom:8px}
+.card small{display:block;color:var(--earth);font:700 10px Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase}
+.card strong{display:block;color:var(--forest);font:700 16px Arial,sans-serif;margin-top:4px}
+.card p{font-size:13px;color:var(--muted);margin-top:5px}
+.taxonomy{margin-top:28px;background:var(--cream);padding:25px;border-radius:5px}
+.taxonomy h3{font:700 18px Arial,sans-serif;color:var(--forest);margin-bottom:12px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px;border-bottom:1px solid var(--line);font-size:14px}
+td:first-child{width:34%;font-weight:bold;color:var(--forest)}
+.plant-photo{width:100%;height:390px;object-fit:cover;border-radius:5px;background:var(--sage-light)}
+.bullets{padding-left:20px;color:var(--muted);margin-top:15px}
+.bullets li{padding:7px 0;border-bottom:1px solid #dfe2d8}
+.compare{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.compare article{background:white;border:1px solid var(--line);padding:19px;border-radius:4px}
+.compare h3{font-size:15px;color:var(--forest);margin-bottom:6px}
+.compare p{font-size:13px;color:var(--muted)}
+.gallery-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-auto-rows:220px;gap:14px}
+.gallery-item{position:relative;overflow:hidden;border-radius:5px;background:linear-gradient(135deg,#dfe7d9,#aab99f);cursor:zoom-in}
+.gallery-item:first-child{grid-row:span 2}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gallery-item:hover img{transform:scale(1.05)}
+.gallery-item figcaption{position:absolute;bottom:0;left:0;right:0;padding:30px 15px 13px;color:white;font:600 13px Arial,sans-serif;background:linear-gradient(transparent,#17271ee0)}
+.gallery-note{font:12px Arial,sans-serif;color:var(--muted);margin-top:15px}
+.use-card{background:white;padding:26px;border-radius:5px;border:1px solid var(--line)}
+.use-card h3{font-size:18px;color:var(--forest);margin:10px 0}
+.use-card p,.use-card li{font-size:14px;color:var(--muted)}
+.use-card ul{padding-left:19px;margin-top:9px}
+.evidence{background:var(--forest);color:white;padding:25px;margin-top:24px;border-radius:5px}
+.evidence p{font-size:14px;color:#e0e8df}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:17px}
+.tab-btn{padding:11px 16px;border:1px solid var(--line);background:var(--cream);color:var(--forest);border-radius:3px;font-weight:700}
+.tab-btn.active{background:var(--forest);color:white}
+.tab-panel{display:none;background:var(--cream);border:1px solid var(--line);padding:28px;border-radius:5px}
+.tab-panel.active{display:block}
+.tab-panel h3{color:var(--forest);margin-bottom:9px}
+.tab-panel p,.tab-panel li{color:var(--muted);font-size:14px}
+.tab-panel ul{padding-left:20px}
+.notice{background:#f1e8d9;border-left:4px solid var(--earth);padding:15px;margin-top:16px;color:#644d38;font:13px Arial,sans-serif}
+.warning{background:white;border-left:5px solid #ad7951;padding:30px;border-radius:4px}
+.warning h3{color:#805332;margin-bottom:12px}
+.warning ul{padding-left:20px;color:var(--muted)}
+.warning li{margin:9px 0}
+.medical{background:#e4eadf;padding:18px;margin-top:18px;color:var(--forest);font-size:14px}
+.cultivation-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cultivation-card{background:var(--cream);padding:20px;border-radius:5px}
+.cultivation-card span{font-size:27px}
+.cultivation-card h3{color:var(--forest);font-size:16px;margin:9px 0}
+.cultivation-card p{color:var(--muted);font-size:13px}
+.faq-layout{display:grid;grid-template-columns:1.3fr .7fr;gap:35px}
+.faq-item{background:white;border:1px solid var(--line);margin-bottom:9px;border-radius:4px;overflow:hidden}
+.faq-q{width:100%;padding:16px;background:white;border:0;text-align:left;display:flex;justify-content:space-between;gap:10px;color:var(--forest);font-weight:700}
+.faq-a{display:none;padding:0 16px 16px;color:var(--muted);font-size:14px}
+.faq-item.open .faq-a{display:block}
+.glossary{background:var(--forest);color:white;padding:26px;border-radius:5px}
+.glossary h3{margin-bottom:12px}
+.glossary div{padding:11px 0;border-bottom:1px solid #ffffff26}
+.glossary dt{color:#e2c7a9;font-weight:bold}
+.glossary dd{font-size:12px;color:#dce4d7}
+footer{background:#1c3026;color:white;padding:48px 0 18px}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px;padding-bottom:28px}
+footer h3,footer h4{margin-bottom:12px;color:#e2c7a9}
+footer p,footer li,footer a{font:13px/1.8 Arial,sans-serif;color:#c8d4c9}
+footer ul{list-style:none}
+footer a:hover{color:white}
+.disclaimer{padding:16px;background:#ffffff12;color:#dce4d7;font:12px/1.6 Arial,sans-serif;margin:10px 0 20px}
+.footer-bottom{text-align:center;border-top:1px solid #ffffff25;padding-top:17px;color:#aebcaf;font:12px Arial,sans-serif}
+.lightbox{display:none;position:fixed;inset:0;z-index:50;background:#0c160ff2;align-items:center;justify-content:center;padding:25px}
+.lightbox.show{display:flex}
+.lightbox img{max-width:92%;max-height:82vh;width:auto;border-radius:4px}
+.lightbox button{position:absolute;right:22px;top:14px;background:none;border:0;color:white;font-size:38px}
+.lightbox p{position:absolute;bottom:15px;color:white;font:13px Arial,sans-serif;text-align:center}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:850px){
+ .menu-toggle{display:block}
+ .nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--paper);padding:20px 5%;box-shadow:var(--shadow);flex-direction:column;gap:15px}
+ .nav-links.show{display:flex}
+ .cards{grid-template-columns:repeat(2,1fr)}
+ .two-col,.faq-layout{grid-template-columns:1fr}
+ .cultivation-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+ .section{padding:60px 0}
+ .hero{min-height:520px;background-position:60% center}
+ .hero-inner{padding:75px 0}
+ .hero h1{font-size:44px}
+ .hero p{font-size:15px}
+ .cards,.compare{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+ .gallery-item:first-child{grid-row:span 2}
+ .cultivation-grid{grid-template-columns:1fr 1fr}
+ .footer-grid{grid-template-columns:1fr}
+ .taxonomy{padding:16px}
+ td{font-size:12px;padding:8px 4px}
+ .tab-panel{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<nav class="navbar container" aria-label="Navegación principal">
+<a class="logo" href="#inicio">HERBARIUM<small>Enciclopedia botánica</small></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<ul class="nav-links" id="navLinks">
+<li><a href="#inicio">Inicio</a></li><li><a href="#botanica">Botánica</a></li><li><a href="#galeria">Galería</a></li><li><a href="#propiedades">Propiedades</a></li><li><a href="#usos">Usos</a></li><li><a href="#precauciones">Precauciones</a></li><li><a href="#faq">FAQ</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<section class="hero" id="inicio"><div class="container hero-inner">
+<span class="hero-tag">Colección de plantas aromáticas · 001</span>
+<h1>Tomillo <em>Thymus vulgaris L.</em></h1>
+<p>Una pequeña planta mediterránea de aroma intenso, apreciada por su importancia botánica, su versatilidad culinaria y su presencia en la herbolaria tradicional.</p>
+<div class="actions"><a class="btn primary" href="#botanica">Explorar ficha botánica</a><a class="btn secondary" href="#usos">Conocer sus usos</a></div>
+</div></section>
+
+<section class="section intro"><div class="container two-col reveal">
+<div><span class="eyebrow">Presentación de la especie</span><h2>Una esencia de la naturaleza mediterránea</h2>
+<p>El tomillo común es una planta aromática perenne de la familia Lamiaceae. Su nombre científico es <em>Thymus vulgaris</em> y es originario de la región mediterránea, especialmente del sur de Europa.</p>
+<p>Desde hace siglos se utiliza para dar sabor a numerosos alimentos y forma parte de distintas tradiciones relacionadas con las plantas medicinales.</p>
+<p>Su resistencia a condiciones relativamente secas, su aroma y sus pequeñas flores lo hacen apreciado en jardines, huertos y cultivos comerciales.</p></div>
+<aside class="quote"><strong>Un pequeño arbusto con grandes cualidades.</strong><p>El tomillo reúne biodiversidad, cultura gastronómica y conocimiento tradicional sobre las plantas aromáticas.</p></aside>
+</div></section>
+
+<section class="section" id="botanica"><div class="container">
+<div class="heading reveal"><span class="eyebrow">Identidad de la especie</span><h2>Ficha botánica y taxonomía</h2><p>Datos científicos y características generales para conocer e identificar el tomillo común.</p></div>
+<div class="cards reveal">
+<article class="card"><div class="ico">🌿</div><small>Nombre común</small><strong>Tomillo</strong><p>También llamado tomillo común o verdadero.</p></article>
+<article class="card"><div class="ico">🔬</div><small>Nombre científico</small><strong><em>Thymus vulgaris</em></strong><p>Especie descrita por Carlos Linneo.</p></article>
+<article class="card"><div class="ico">🌸</div><small>Familia</small><strong>Lamiaceae</strong><p>Incluye también menta, albahaca y orégano.</p></article>
+<article class="card"><div class="ico">🌍</div><small>Origen</small><strong>Región mediterránea</strong><p>Principalmente zonas del sur de Europa.</p></article>
+<article class="card"><div class="ico">☀️</div><small>Hábitat y clima</small><strong>Soleado y seco</strong><p>Prefiere suelos ligeros y bien drenados.</p></article>
+<article class="card"><div class="ico">🌱</div><small>Parte utilizada</small><strong>Hojas y sumidades floridas</strong><p>Se aprovechan sus partes aéreas aromáticas.</p></article>
+<article class="card"><div class="ico">🌺</div><small>Floración</small><strong>Primavera y verano</strong><p>Varía según la región y el clima.</p></article>
+<article class="card"><div class="ico">🌾</div><small>Tipo de planta</small><strong>Subarbusto perenne</strong><p>Pequeño, ramificado y parcialmente leñoso.</p></article>
+<article class="card"><div class="ico">🇲🇽</div><small>Distribución</small><strong>Cultivo internacional</strong><p>Se cultiva en México y otros países.</p></article>
+</div>
+<div class="taxonomy reveal"><h3>Clasificación taxonómica</h3><table>
+<tr><td>Reino</td><td>Plantae</td></tr><tr><td>División</td><td>Tracheophyta</td></tr><tr><td>Clase</td><td>Magnoliopsida</td></tr><tr><td>Orden</td><td>Lamiales</td></tr><tr><td>Familia</td><td>Lamiaceae</td></tr><tr><td>Género</td><td><em>Thymus</em></td></tr><tr><td>Especie</td><td><em>Thymus vulgaris</em> L.</td></tr>
+</table></div>
+</div></section>
+
+<section class="section identification"><div class="container">
+<div class="two-col reveal"><div><span class="eyebrow">Morfología vegetal</span><h2>¿Cómo identificar el tomillo?</h2>
+<p>Es un subarbusto compacto y ramificado que suele medir aproximadamente entre 15 y 40 centímetros, aunque el tamaño depende de las condiciones de crecimiento.</p>
+<ul class="bullets"><li><b>Tallo:</b> delgado, ramificado y leñoso en la base.</li><li><b>Hojas:</b> pequeñas, opuestas, ovaladas y verde grisáceas.</li><li><b>Flores:</b> pequeñas, agrupadas, lilas, rosadas o blanquecinas.</li><li><b>Aroma:</b> intenso, herbal y cálido.</li><li><b>Componentes:</b> puede contener timol y carvacrol.</li></ul>
+</div>
+<img class="plant-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Thymus%20vulgaris.jpg" alt="Planta de tomillo común Thymus vulgaris" loading="lazy" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Thymus-vulgaris.JPG';">
+</div>
+<div class="compare reveal"><article><h3>Tomillo común</h3><p><em>Thymus vulgaris</em>. Hojas pequeñas y aroma herbal intenso.</p></article><article><h3>Tomillo limonero</h3><p><em>Thymus × citriodorus</em>. Se distingue por su fragancia cítrica.</p></article><article><h3>Orégano</h3><p><em>Origanum vulgare</em>. Tiene hojas generalmente mayores y aroma diferente.</p></article></div>
+</div></section>
+
+<section class="section" id="galeria"><div class="container">
+<div class="heading reveal"><span class="eyebrow">Registro visual</span><h2>Galería del tomillo</h2><p>Observa diferentes fotografías de la especie. Selecciona una para ampliarla.</p></div>
+<div class="gallery-grid reveal">
+<figure class="gallery-item" data-caption="Tomillo común: planta y follaje"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/THYMUS%20VULGARIS.jpg" alt="Tomillo común formando una mata" loading="lazy" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Thymus%20vulgaris.jpg';"><figcaption>Planta completa</figcaption></figure>
+<figure class="gallery-item" data-caption="Ejemplar de Thymus vulgaris"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Thymus-vulgaris.JPG" alt="Ejemplar de tomillo" loading="lazy" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Thymus%20vulgaris.jpg';"><figcaption>Follaje aromático</figcaption></figure>
+<figure class="gallery-item" data-caption="Tomillo en flor"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flowering%20Thymus%20vulgaris.jpg" alt="Flores del tomillo común" loading="lazy" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/THYMUS%20VULGARIS.jpg';"><figcaption>Flores pequeñas</figcaption></figure>
+<figure class="gallery-item" data-caption="Tomillo común en su ambiente de cultivo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Thymus%20vulgaris%20%28common%20thyme%29%2C%20common%20thyme%20forming%20a%20low%2C%20woody%20clump%20at%20the%20edge%20of%20a%20bed%20%28SaatPilot%29.jpg" alt="Mata baja y leñosa de tomillo común" loading="lazy" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/THYMUS%20VULGARIS.jpg';"><figcaption>Arbusto bajo y leñoso</figcaption></figure>
+<figure class="gallery-item" data-caption="Tomillo común, especie aromática mediterránea"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Thymus%20vulgaris0.jpg" alt="Fotografía botánica del tomillo" loading="lazy" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Thymus-vulgaris.JPG';"><figcaption>Detalle botánico</figcaption></figure>
+</div>
+<p class="gallery-note">Imágenes alojadas en Wikimedia Commons. Consulta las páginas de cada archivo para revisar autoría y licencia.</p>
+</div></section>
+
+<section class="section uses" id="propiedades"><div class="container">
+<div class="heading reveal"><span class="eyebrow">Importancia y aprovechamiento</span><h2>Propiedades y usos tradicionales</h2><p>Es importante distinguir la tradición herbolaria, el uso gastronómico y los resultados de la investigación científica.</p></div>
+<div class="cards reveal">
+<article class="use-card"><div class="ico">🌿</div><h3>Herbolaria tradicional</h3><p>Tradicionalmente se ha empleado en preparaciones populares relacionadas con molestias respiratorias y digestivas.</p><ul><li>Preparaciones tradicionales para la tos.</li><li>Uso popular para molestias de garganta.</li><li>Uso tradicional relacionado con la digestión.</li></ul></article>
+<article class="use-card"><div class="ico">🧪</div><h3>Compuestos naturales</h3><p>Su aceite esencial puede contener compuestos aromáticos estudiados en laboratorio.</p><ul><li>Timol.</li><li>Carvacrol.</li><li>Otros terpenos y compuestos fenólicos.</li></ul></article>
+<article class="use-card"><div class="ico">🍲</div><h3>Uso gastronómico</h3><p>Es un condimento valorado por su aroma. Se usa fresco o seco.</p><ul><li>Caldos y sopas.</li><li>Carnes y verduras.</li><li>Adobos y salsas.</li><li>Hierbas de Provenza y bouquet garni.</li></ul></article>
+</div>
+<div class="evidence reveal"><h3>¿Qué dice la investigación?</h3><p>El timol y el carvacrol muestran actividad antimicrobiana en diversos estudios experimentales, especialmente in vitro. Esto no demuestra que consumir tomillo cure infecciones ni sustituya medicamentos. La evidencia clínica depende de la preparación y de la condición estudiada.</p></div>
+</div></section>
+
+<section class="section" id="usos"><div class="container">
+<div class="heading reveal"><span class="eyebrow">Aprovechamiento responsable</span><h2>¿Cómo se utiliza el tomillo?</h2><p>Selecciona una pestaña para conocer distintas presentaciones y recomendaciones generales.</p></div>
+<div class="tabs reveal" role="tablist">
+<button class="tab-btn active" data-tab="infusion" role="tab" aria-selected="true">Infusión</button><button class="tab-btn" data-tab="vapor" role="tab" aria-selected="false">Vahos</button><button class="tab-btn" data-tab="cocina" role="tab" aria-selected="false">Cocina</button><button class="tab-btn" data-tab="aceite" role="tab" aria-selected="false">Aceite esencial</button><button class="tab-btn" data-tab="guardar" role="tab" aria-selected="false">Conservación</button>
+</div>
+<article class="tab-panel active" id="infusion" role="tabpanel"><h3>Infusión de tomillo</h3><p>La infusión es una preparación tradicional en la que se utiliza material vegetal para aromatizar agua caliente.</p><ul><li>Puede prepararse con hojas secas o ramas frescas aptas para consumo.</li><li>Durante la preparación se suele mantener la taza tapada.</li><li>También se menciona tradicionalmente para realizar gárgaras, sin que esto sustituya una valoración médica.</li></ul><div class="notice">No hay una cantidad o frecuencia medicinal universal adecuada para todas las personas. En menores de edad, consulta a un profesional de salud antes de usar preparados con fines medicinales.</div></article>
+<article class="tab-panel" id="vapor" role="tabpanel"><h3>Vapores e inhalaciones</h3><p>Los vahos con plantas aromáticas forman parte de algunas tradiciones populares para molestias respiratorias.</p><p>Sin embargo, acercarse a recipientes con agua caliente puede causar quemaduras. Tampoco está demostrado que el vapor de tomillo cure una enfermedad respiratoria.</p><div class="notice">Evita inhalar sobre agua hirviendo o añadir aceites esenciales a recipientes de vapor sin indicación profesional.</div></article>
+<article class="tab-panel" id="cocina" role="tabpanel"><h3>Uso culinario</h3><p>Es una de las formas más habituales de aprovechar el tomillo.</p><ul><li>El fresco aporta un aroma herbal delicado.</li><li>El seco suele tener un sabor más concentrado.</li><li>Combina con romero, laurel, ajo y perejil.</li><li>Se incorpora a sopas, guisos, carnes, verduras y salsas.</li></ul><div class="notice">Utiliza hierbas correctamente identificadas, limpias y aptas para consumo alimentario.</div></article>
+<article class="tab-panel" id="aceite" role="tabpanel"><h3>Aceite esencial</h3><p>Es un producto concentrado obtenido mediante extracción de los compuestos aromáticos de la planta. No equivale a una infusión ni a una hierba culinaria.</p><ul><li>Su composición puede variar según la planta y su origen.</li><li>Puede estar presente en productos comerciales formulados.</li><li>La concentración hace que requiera precauciones especiales.</li></ul><div class="notice">No ingerir aceite esencial puro ni aplicarlo directamente sobre la piel. Puede causar irritación, alergias o intoxicación. No prepares diluciones caseras para uso medicinal.</div></article>
+<article class="tab-panel" id="guardar" role="tabpanel"><h3>Conservación</h3><p>Para conservar el aroma y la calidad de las hojas:</p><ul><li>Selecciona ramas sanas y limpias.</li><li>Evita almacenar material húmedo.</li><li>Guarda las hojas secas en recipientes herméticos.</li><li>Mantén los frascos lejos de la luz, el calor y la humedad.</li><li>Etiqueta los recipientes con el nombre y la fecha.</li></ul></article>
+</div></section>
+
+<section class="section" id="precauciones" style="background:#f3ece2"><div class="container">
+<div class="heading reveal"><span class="eyebrow">Información importante</span><h2>Precauciones y contraindicaciones</h2><p>El uso culinario habitual es diferente del uso medicinal concentrado y de los aceites esenciales.</p></div>
+<div class="warning reveal"><h3>⚠ Recomendaciones de seguridad</h3><ul>
+<li><b>Embarazo y lactancia:</b> evitar la automedicación con preparados concentrados o aceites esenciales.</li>
+<li><b>Niños pequeños:</b> no administrar aceites esenciales ni preparados medicinales sin indicación sanitaria.</li>
+<li><b>Alergias:</b> las personas sensibles al tomillo u otras plantas de la familia Lamiaceae deben tener precaución.</li>
+<li><b>Molestias digestivas:</b> los preparados concentrados pueden provocar irritación o malestar.</li>
+<li><b>Medicamentos:</b> si se toman anticoagulantes, antihipertensivos u otros fármacos, consultar a un profesional sobre posibles interacciones; no se deben asumir interacciones específicas sin evidencia.</li>
+<li><b>Aceite esencial:</b> puede ocasionar efectos adversos si se utiliza incorrectamente.</li>
+</ul><div class="medical"><b>Importante:</b> no utilices el tomillo para sustituir diagnósticos, tratamientos ni medicamentos indicados por profesionales de la salud.</div></div>
+</div></section>
+
+<section class="section"><div class="container">
+<div class="heading reveal"><span class="eyebrow">Cultivo y reproducción</span><h2>El tomillo en el jardín</h2><p>Puede cultivarse en jardines, huertos y macetas si cuenta con condiciones adecuadas.</p></div>
+<div class="cultivation-grid reveal">
+<article class="cultivation-card"><span>☀️</span><h3>Luz solar</h3><p>Prefiere lugares soleados y buena iluminación.</p></article>
+<article class="cultivation-card"><span>🪴</span><h3>Suelo</h3><p>Necesita sustrato ligero y buen drenaje.</p></article>
+<article class="cultivation-card"><span>💧</span><h3>Riego</h3><p>Riego moderado; no tolera el encharcamiento.</p></article>
+<article class="cultivation-card"><span>🌱</span><h3>Reproducción</h3><p>Puede propagarse mediante semillas o esquejes.</p></article>
+</div>
+</div></section>
+
+<section class="section faq" id="faq"><div class="container">
+<div class="heading reveal"><span class="eyebrow">Aprendizaje y consulta</span><h2>Preguntas frecuentes</h2><p>Respuestas breves para comprender mejor las características y aplicaciones del tomillo.</p></div>
+<div class="faq-layout reveal"><div>
+<article class="faq-item"><button class="faq-q" aria-expanded="false">¿Es mejor usar tomillo fresco o seco?<span>+</span></button><div class="faq-a">Ambos son útiles en la cocina. El fresco tiene un aroma más delicado, mientras que el seco suele presentar un sabor más concentrado.</div></article>
+<article class="faq-item"><button class="faq-q" aria-expanded="false">¿Para qué sirve el timol?<span>+</span></button><div class="faq-a">Es un compuesto fenólico del tomillo que se estudia por su actividad antimicrobiana experimental y se utiliza en algunas formulaciones comerciales.</div></article>
+<article class="faq-item"><button class="faq-q" aria-expanded="false">¿Cómo se diferencia del orégano?<span>+</span></button><div class="faq-a">Son especies distintas de la misma familia. El tomillo suele tener hojas más pequeñas y un aroma diferente al del orégano.</div></article>
+<article class="faq-item"><button class="faq-q" aria-expanded="false">¿Se puede cultivar en una maceta?<span>+</span></button><div class="faq-a">Sí. Necesita una maceta con drenaje, sustrato ligero y buena iluminación.</div></article>
+<article class="faq-item"><button class="faq-q" aria-expanded="false">¿Cuánto tiempo se puede tomar en infusión?<span>+</span></button><div class="faq-a">No existe una duración universal para todas las personas. Si se pretende usar con fines medicinales, se debe consultar a un profesional de salud.</div></article>
+<article class="faq-item"><button class="faq-q" aria-expanded="false">¿En qué época florece?<span>+</span></button><div class="faq-a">Generalmente durante primavera y verano, aunque depende del clima y de las condiciones de cultivo.</div></article>
+</div>
+<aside class="glossary"><h3>Glosario botánico</h3><dl>
+<div><dt>Arbusto</dt><dd>Planta leñosa con varios tallos ramificados.</dd></div>
+<div><dt>Sumidad florida</dt><dd>Parte superior de la planta que contiene flores.</dd></div>
+<div><dt>Perennifolio</dt><dd>Vegetal que conserva hojas durante todo el año.</dd></div>
+<div><dt>Timol</dt><dd>Compuesto aromático de naturaleza fenólica.</dd></div>
+<div><dt>Taxonomía</dt><dd>Ciencia que clasifica e identifica seres vivos.</dd></div>
+<div><dt>Esqueje</dt><dd>Fragmento vegetal utilizado para propagar una planta.</dd></div>
+</dl></aside></div>
+</div></section>
+</main>
+
+<footer><div class="container">
+<div class="footer-grid">
+<div><h3>HERBARIUM</h3><p>Un espacio educativo dedicado al conocimiento, la identificación y la importancia de las plantas.</p></div>
+<div><h4>Navegación</h4><ul><li><a href="#inicio">Inicio</a></li><li><a href="#botanica">Ficha botánica</a></li><li><a href="#galeria">Galería</a></li><li><a href="#propiedades">Propiedades</a></li><li><a href="#usos">Formas de uso</a></li></ul></div>
+<div><h4>Referencias y recursos</h4><ul>
+<li><a href="https://powo.science.kew.org/" target="_blank" rel="noopener">Plants of the World Online</a></li>
+<li><a href="https://www.gbif.org/" target="_blank" rel="noopener">Global Biodiversity Information Facility</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/Category:Thymus_vulgaris" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+<li><a href="https://www.ema.europa.eu/" target="_blank" rel="noopener">Agencia Europea de Medicamentos</a></li>
+</ul></div>
+</div>
+<div class="disclaimer"><b>Aviso educativo y médico:</b> esta página tiene fines informativos y educativos. Los usos tradicionales no constituyen por sí mismos evidencia de eficacia clínica ni sustituyen la valoración, el diagnóstico o el tratamiento de un profesional de la salud.</div>
+<div class="footer-bottom">© 2026 HERBARIUM · Enciclopedia Botánica · Thymus vulgaris</div>
+</div></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imágenes">
+<button id="closeLightbox" aria-label="Cerrar imagen">×</button><img id="lightboxImage" src="" alt=""><p id="lightboxCaption"></p>
+</div>
+
+<script>
+"use strict";
+
+// Menú móvil
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+menuToggle.addEventListener("click", () => {
+  const open = navLinks.classList.toggle("show");
+  menuToggle.setAttribute("aria-expanded", String(open));
+  menuToggle.textContent = open ? "×" : "☰";
+});
+navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+  navLinks.classList.remove("show");
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.textContent = "☰";
+}));
+
+// Pestañas
+document.querySelectorAll(".tab-btn").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".tab-btn").forEach(b => {
+      b.classList.remove("active");
+      b.setAttribute("aria-selected", "false");
+    });
+    document.querySelectorAll(".tab-panel").forEach(panel => panel.classList.remove("active"));
+    button.classList.add("active");
+    button.setAttribute("aria-selected", "true");
+    const panel = document.getElementById(button.dataset.tab);
+    if (panel) panel.classList.add("active");
+  });
+});
+
+// Preguntas frecuentes
+document.querySelectorAll(".faq-q").forEach(button => {
+  button.addEventListener("click", () => {
+    const item = button.closest(".faq-item");
+    const open = item.classList.toggle("open");
+    button.setAttribute("aria-expanded", String(open));
+    button.querySelector("span").textContent = open ? "−" : "+";
+  });
+});
+
+// Visor de imágenes
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxCaption = document.getElementById("lightboxCaption");
+const closeLightbox = document.getElementById("closeLightbox");
+
+document.querySelectorAll(".gallery-item").forEach(item => {
+  item.addEventListener("click", () => {
+    const img = item.querySelector("img");
+    if (!img || !img.complete || img.naturalWidth === 0) return;
+    lightboxImage.src = img.currentSrc || img.src;
+    lightboxImage.alt = img.alt;
+    lightboxCaption.textContent = item.dataset.caption || img.alt;
+    lightbox.classList.add("show");
+    closeLightbox.focus();
+  });
+});
+function hideLightbox() {
+  lightbox.classList.remove("show");
+  lightboxImage.removeAttribute("src");
+}
+closeLightbox.addEventListener("click", hideLightbox);
+lightbox.addEventListener("click", event => {
+  if (event.target === lightbox) hideLightbox();
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") hideLightbox();
+});
+
+// Aparición suave de secciones; respaldo para navegadores sin IntersectionObserver
+const revealItems = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.08});
+  revealItems.forEach(el => observer.observe(el));
+} else {
+  revealItems.forEach(el => el.classList.add("visible"));
+}
+</script>
+</body>
+</html>
